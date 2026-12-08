@@ -6,10 +6,10 @@ log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - xiaohe
   type: ss
-  server: 20.164.210.249
+  server: 20.164.41.33
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: WDpvByKIKrB30kNl
+  password: 0lFlsFsSMLLgUnDj
   udp: true
 - name: 🇿🇦 ZA 02 - xiaohe
   type: ss
