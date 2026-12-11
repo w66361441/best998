@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+- name: 🇲🇲 MM 01 - xiaohe
   type: vless
-  server: 5.23.53.44
+  server: 104.21.75.4
   port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: baza221.wba-pn.ru
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
   network: ws
   ws-opts:
-    path: /
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
     headers:
-      Host: 5.23.53.44
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇲🇲 MM 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  - 🇲🇲 MM 01 - xiaohe
 rules:
 - MATCH,PROXIES
